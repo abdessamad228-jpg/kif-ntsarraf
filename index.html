@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b1a">
+<title>كيف أتصرف؟</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+<!-- Pi SDK: only works inside Pi Browser (or sandbox.minepi.com). Elsewhere the app runs as guest. -->
+<script src="https://sdk.minepi.com/pi-sdk.js"></script>
+</head>
+<body>
+<div class="glow"></div>
+<main class="app">
+  <header class="top">
+    <div class="brand">كيف أتصرف؟</div>
+    <div class="tools">
+      <button class="chip" id="langBtn" type="button"></button>
+      <div class="streak" id="streak">🔥 <span id="streakNum">0</span></div>
+    </div>
+  </header>
+
+  <section id="screenIntro" class="screen">
+    <p class="kicker" data-i18n="kicker"></p>
+    <h1 data-i18n="hero"></h1>
+    <button class="btn gold" id="startBtn"></button>
+    <p class="note" id="streakNote" hidden></p>
+    <p class="note" id="doneNote" data-i18n="done" hidden></p>
+    <button class="link" id="piBtn" type="button" hidden></button>
+    <button class="link" id="claimBtn" type="button" hidden></button>
+    <p class="user" id="userLine"></p>
+  </section>
+
+  <section id="screenQuestion" class="screen" hidden>
+    <p class="kicker" id="catLabel"></p>
+    <h2 class="scenario" id="scenarioText"></h2>
+    <p class="ask" data-i18n="ask"></p>
+    <div class="options" id="options"></div>
+  </section>
+
+  <section id="screenResult" class="screen" hidden>
+    <p class="verdict" id="verdict"></p>
+    <div class="best"><span class="tag" data-i18n="bestTag"></span><p id="bestText"></p></div>
+    <div class="wise"><p id="explainText"></p></div>
+    <p class="streakmsg" id="streakMsg"></p>
+    <button class="btn" id="shareBtn"></button>
+    <button class="btn gold" id="againBtn" data-i18n="back"></button>
+  </section>
+
+  <footer class="foot"><span id="statLine"></span> <a href='/privacy' style='color:#9aa3bd;font-size:12px'>الخصوصية · Privacy</a> <a href='/terms' style='color:#9aa3bd;font-size:12px'>الشروط · Terms</a></footer>
+</main>
+<script src="scenarios.js"></script>
+<script src="scenarios-en-fr.js"></script>
+<script src="scenarios-id.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js?v=12"></script>
+</body>
+</html>
